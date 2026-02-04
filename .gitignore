@@ -1,0 +1,13 @@
+# OAuth tokens and credentials - never commit
+gtm_token.json
+credentials.json
+client_secret*.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Misc
+.DS_Store
